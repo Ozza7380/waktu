@@ -1,3 +1,4 @@
+//mengandalkan sistem/by sistem
 // format lokal (mendeteksi waktu perangkat)
 console.log(new Date().toLocaleString())
 
