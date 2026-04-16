@@ -3,13 +3,13 @@ console.log(new Date())
 
 // tampilkan tahun sekarang
 const d = new Date()
-console.log(d.getFullYear)
+console.log(d.getFullYear())
 
 // ambil bulan 0-11
-console.log(d.getMonth)
+console.log(d.getMonth())
 
 // ambil tanggal hari ini
-console.log(new Date().getDate)
+console.log(new Date().getDate())
 
 // ambil jam sekarang
 console.log(new Date().getHours())
